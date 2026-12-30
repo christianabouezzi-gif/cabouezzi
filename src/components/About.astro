@@ -1,24 +1,28 @@
 ---
-import Section from "./Section.astro";
-import { Image } from "astro:assets";
-import type { AboutProps, HeroProps } from "@types";
-
-type Props = AboutProps & Pick<HeroProps, "name">;
-
-const { description, image, name } = Astro.props;
+import type { AboutProps } from "@types";
+type Props = AboutProps;
+const { description } = Astro.props;
+const paragraphs = description.trim().split(/\n\s*\n/).map((part) => part.trim());
+const focus = [
+  "Medical devices", "Digital signal processing", "Biomedical imaging",
+  "MATLAB", "Python", "Arduino", "LTspice", "Circuit testing",
+];
 ---
 
-<Section text="About Me" href="about">
-  <div class="flex flex-col items-center gap-12 md:flex-row md:gap-8">
-    <p class="w-auto text-base text-neutral md:pr-5">{description}</p>
-    <div class="h-72 w-72 shrink-0 rotate-[5deg] bg-white p-1 md:rotate-[7deg]">
-      <Image
-        class="object-cover w-full h-full rounded-2xl"
-        src={image}
-        width="300"
-        height="300"
-        alt={name}
-      />
-    </div>
+<section id="about" class="section about-section" aria-labelledby="about-title">
+  <div class="section-heading">
+    <h2 id="about-title">About me</h2>
+    <span class="section-rule" aria-hidden="true"></span>
   </div>
-</Section>
+  <div class="about-grid">
+    <div class="about-copy">
+      {paragraphs.map((paragraph) => <p>{paragraph}</p>)}
+    </div>
+    <aside class="focus-panel" aria-labelledby="focus-title">
+      <h3 id="focus-title">Technical focus</h3>
+      <ul class="focus-list">
+        {focus.map((item) => <li>{item}</li>)}
+      </ul>
+    </aside>
+  </div>
+</section>

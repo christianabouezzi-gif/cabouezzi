@@ -1,34 +1,26 @@
 ---
 import type { SiteConfig } from "@types";
-
 type Props = Pick<SiteConfig, "author" | "socialLinks">;
-
 const { author, socialLinks } = Astro.props;
 const currentYear = new Date().getFullYear();
 ---
 
-<footer
-  class="w-full border-t border-neutral/20 px-5 pt-5 pb-8 text-center text-white"
->
-  <ul class="mb-5 flex flex-wrap justify-center gap-x-5 text-xs">
-    {
-      socialLinks.map(({ text, href }) => (
-        <li>
-          <a
-            href={href}
-            target="_blank"
-            class="inline-block px-4 py-3 after:relative after:-bottom-1 after:content-[url(/external.svg)] hover:text-primary"
-          >
-            {text}
-          </a>
-        </li>
-      ))
-    }
-  </ul>
-  <p class="text-xs">
-    {author} © {currentYear}.
-     <!-- <span class="text-neutral"
-      >Designed & Developed by</span
-    > Christian Abou-Ezzi -->
-  </p>
+<footer class="site-footer" id="contact" aria-labelledby="contact-title">
+  <div class="footer-inner">
+    <div class="footer-main">
+      <div>
+        <h2 id="contact-title">Let’s connect.</h2>
+        <p>Interested in my work or an engineering opportunity?</p>
+      </div>
+      <ul class="footer-links">
+        {socialLinks.map(({ text, href }) => (
+          <li><a href={href} target={href.startsWith("mailto:") ? undefined : "_blank"} rel="noopener noreferrer">{text} <span aria-hidden="true">↗</span></a></li>
+        ))}
+      </ul>
+    </div>
+    <div class="footer-bottom">
+      <span>© {currentYear} {author}</span>
+      <a href="#hero">Back to top ↑</a>
+    </div>
+  </div>
 </footer>

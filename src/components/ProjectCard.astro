@@ -1,0 +1,30 @@
+---
+import type { ProjectProps } from "@types";
+interface Props { project: ProjectProps; featured?: boolean }
+const { project, featured = false } = Astro.props;
+const { name, category, summary, image, linkPreview, linkSource, linkPreviewLabel } = project;
+const sourceLabel = linkSource?.toLowerCase().endsWith(".pdf") ? "Full report" : "GitHub";
+---
+
+<article class:list={["project-card", { "featured-card": featured }]}>
+  <div class="project-media">
+    <img src={image} alt={name + " project illustration"} loading="lazy" decoding="async" />
+  </div>
+  <div class="project-details">
+    <p class="project-category">{category}</p>
+    <h3>{name}</h3>
+    <p class="project-summary">{summary}</p>
+    <div class="project-actions">
+      {linkPreview && (
+        <a class="project-link project-link-primary" href={linkPreview} target="_blank" rel="noopener noreferrer">
+          {linkPreviewLabel || "View preview"} <span aria-hidden="true">↗</span>
+        </a>
+      )}
+      {linkSource && (
+        <a class="project-link" href={linkSource} target="_blank" rel="noopener noreferrer">
+          {sourceLabel} <span aria-hidden="true">↗</span>
+        </a>
+      )}
+    </div>
+  </div>
+</article>
