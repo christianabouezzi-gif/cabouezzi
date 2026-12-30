@@ -103,6 +103,13 @@ export const SITE_CONTENT: SiteContent = {
       linkSource: "Hardware_projects.pdf",
       image: "/210_circuit.jpeg",
     },
+    {
+      name: "Lola — Personal AI Assistant",
+      summary: "A local-first voice and text assistant that remembers useful information, answers questions, and helps with everyday tasks and engineering projects.",
+      linkPreview: "https://github.com/christianabouezzi-gif/cabouezzi/tree/main/Lola-Portfolio",
+      linkPreviewLabel: "Project Documentation",
+      image: "/lola-overview.png",
+    },
   ],
   about: {
     description: `
