@@ -35,6 +35,7 @@ export interface ProjectProps {
   summary: string;
   image: string;
   linkPreview?: string;
+  linkPreviewLabel?: string;
   linkSource?: string;
 }
 
@@ -47,3 +48,4 @@ export interface HeaderProps {
   siteLogo: string;
   navLinks: { text: string; href: string }[];
 }
+

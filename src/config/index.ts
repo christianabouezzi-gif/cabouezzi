@@ -69,6 +69,13 @@ export const SITE_CONTENT: SiteContent = {
       image: "/cad_SDP.jpeg",
     },
     {
+      name: "Butterworth Filter Design & Hardware Verification",
+      summary: "Designed a 10th-order digital Butterworth filter and built a 12th-order Sallen-Key analog circuit. Compared MATLAB and LTspice simulations with oscilloscope measurements.",
+      linkPreview: "/butterworth-filter-report.pdf",
+      linkPreviewLabel: "View Technical Report",
+      image: "/butterworth-cover.jpg",
+    },
+    {
       name: "Digital Signal Processing",
       summary: "Advanced discrete-time filter design in MATLAB, featuring high-order filters for FDM audio recovery and image filtering.",
       linkPreview: "/Digital Signal Processing portfolio.pdf",
@@ -108,3 +115,4 @@ export const SITE_CONTENT: SiteContent = {
 };
 
 // #5755ff
+
