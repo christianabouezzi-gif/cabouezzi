@@ -4,8 +4,8 @@ import ProjectCard from "./ProjectCard.astro";
 
 interface Props { projects: ProjectProps[] }
 const { projects } = Astro.props;
-const featured = projects.slice(0, 3);
-const additional = projects.slice(3);
+const featured = projects.slice(0, 4);
+const additional = projects.slice(4);
 ---
 
 <section class="projects-section section" id="projects" aria-labelledby="projects-title">

@@ -25,9 +25,9 @@ export const SITE_CONFIG: SiteConfig = {
 export const SITE_CONTENT: SiteContent = {
   hero: {
     name: "Christian Abou-Ezzi",
-    specialty: "Biomedical Engineer",
+    specialty: "Biomedical Engineer · Signal Processing & Instrumentation",
     summary:
-      "I design and test medical devices, develop signal-processing solutions, and build practical AI and embedded systems.",
+      "I work on digital and analog signal processing, medical device design and testing, and practical AI and embedded systems.",
     email: "christian.abouezzi@gmail.com",
   },
   experience: [
