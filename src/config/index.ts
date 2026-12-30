@@ -71,8 +71,8 @@ export const SITE_CONTENT: SiteContent = {
     {
       name: "Butterworth Filter Design & Hardware Verification",
       summary: "Designed a 10th-order digital Butterworth filter and built a 12th-order Sallen-Key analog circuit. Compared MATLAB and LTspice simulations with oscilloscope measurements.",
-      linkPreview: "/butterworth-filter-report.pdf",
-      linkPreviewLabel: "View Technical Report",
+      linkPreview: "/butterworth-filter-preview.pdf",
+      linkSource: "/butterworth-filter-report.pdf",
       image: "/butterworth-cover.jpg",
     },
     {
