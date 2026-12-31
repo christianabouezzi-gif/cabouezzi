@@ -45,7 +45,7 @@ These systems are implemented and are still being refined. Features may depend o
 
 ## A look inside Lola
 
-These visuals explain the project using fictional demo data. The chat image is a screenshot of Lola's actual interface running in demo mode; the hub image illustrates the implemented interface. The neural map uses Lola's built-in synthetic demo graph. No personal conversations or real account information are shown.
+These screenshots show Lola's actual interfaces running in demo mode with fictional data. The neural map uses Lola's built-in synthetic demo graph. No personal conversations or real account information are shown.
 
 ### Typed chat
 
@@ -55,15 +55,21 @@ Lola also works through a text-based chat. It uses the same assistant system and
 
 ### Agent hub
 
-![Lola's agent hub with specialist tools connected to the local assistant](images/hub-demo.jpg)
+![Actual Lola agent hub in demo mode, with the central orb, specialist tools, and activity feed](images/hub-actual.jpg)
 
 The hub represents the different tools that Lola can use. Instead of asking the language model to do every task, Lola can direct a request to a specialized part of the system, such as lights, reminders, research, or circuit simulation.
 
 ### Neural map
 
-![Visualization of Lola's fictional demo memory network showing connected topic clusters](images/neural-demo.jpg)
+**Brain view**
 
-The neural map visualizes how stored information connects. Each node represents a conversation, idea, topic, or other item; a line shows a relationship. This is a memory-network visualization, not a view of the neural network weights inside the language model. The example contains 407 fictional nodes and 1,338 connections.
+![Actual Lola neural map in brain view with fictional topic clusters](images/neural-brain-actual.jpg)
+
+**Web view**
+
+![Actual Lola neural map in web view with topic clusters and highlighted relationships](images/neural-web-actual.jpg)
+
+The neural map visualizes how stored information connects. Each node represents a conversation, idea, topic, or other item; a line shows a relationship. This is a memory-network visualization, not a view of the neural network weights inside the language model. The example shown contains 1,068 fictional nodes and 4,792 connections. The Brain and Web views display the same underlying memory network in different layouts.
 
 ## How Lola remembers
 
