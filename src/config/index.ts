@@ -76,7 +76,7 @@ export const SITE_CONTENT: SiteContent = {
       summary: "A local-first voice and text assistant that remembers useful information, answers questions, and helps with everyday tasks and engineering projects.",
       linkPreview: "https://github.com/christianabouezzi-gif/cabouezzi/tree/main/Lola-Portfolio",
       linkPreviewLabel: "Project Documentation",
-      image: "/lola-overview.png",
+      image: "/lola-chat-actual.jpg",
     },
     {
       name: "Butterworth Filter Design & Hardware Verification",

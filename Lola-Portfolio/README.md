@@ -45,11 +45,11 @@ These systems are implemented and are still being refined. Features may depend o
 
 ## A look inside Lola
 
-These visuals explain the project using fictional demo data. The chat and hub images are illustrations of the implemented interfaces rather than live screenshots. The neural map uses Lola's built-in synthetic demo graph. No personal conversations or real account information are shown.
+These visuals explain the project using fictional demo data. The chat image is a screenshot of Lola's actual interface running in demo mode; the hub image illustrates the implemented interface. The neural map uses Lola's built-in synthetic demo graph. No personal conversations or real account information are shown.
 
 ### Typed chat
 
-![Illustration of Lola's typed chat with a sample signal-processing study conversation](images/chat-demo.jpg)
+![Screenshot of Lola's typed chat in demo mode with a sample signal-processing study conversation](images/chat-actual.jpg)
 
 Lola also works through a text-based chat. It uses the same assistant system and memory as the voice interface, so I can hold a longer conversation or ask for help with an engineering problem.
 
