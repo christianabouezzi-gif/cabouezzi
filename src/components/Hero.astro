@@ -1,29 +1,27 @@
 ---
 import type { HeroProps } from "@types";
-type Props = HeroProps;
-
-const { name, specialty, summary, email } = Astro.props;
+type Props = HeroProps & { image: string };
+const { name, specialty, summary, email, image } = Astro.props;
 ---
 
-<section class="py-24 md:py-32" id="#hero">
-  <h1
-    class="mb-1.5 font-serif text-7xl font-bold tracking-tightest text-white sm:text-8xl md:mb-0 md:text-8xl"
-  >
-    {name}
-  </h1>
-  <p
-    class="mb-9 font-serif text-4xl leading-11.5 font-bold tracking-tighter text-primary sm:text-5xl md:text-6xl"
-  >
-    {specialty}
-  </p>
-  <p class="mb-16 text-base font-normal text-neutral md:text-lg">
-    {summary}
-  </p>
-
-  <a
-    class="inline-block rounded-full bg-primary px-8 py-5 text-sm leading-5 font-medium text-[#fff]"
-  href="https://www.linkedin.com/in/christian-abou-ezzi-202a50241/"
-  target="_blank"
-  rel="noopener noreferrer"
->Get in Touch</a>
+<section class="hero" id="hero" aria-labelledby="hero-title">
+  <div class="hero-content">
+    <p class="eyebrow"><span class="location-dot" aria-hidden="true"></span> Boston, Massachusetts</p>
+    <h1 id="hero-title">{name}</h1>
+    <p class="hero-specialty">{specialty}</p>
+    <p class="hero-summary">{summary}</p>
+    <div class="hero-actions">
+      <a class="button button-primary" href="#projects">Explore projects <span aria-hidden="true">↓</span></a>
+      <a class="button button-outline" href={`mailto:${email}`}>Get in touch</a>
+    </div>
+  </div>
+  <figure class="portrait-card">
+    <div class="portrait-image">
+      <img src={image} alt={name} width="1364" height="1153" fetchpriority="high" decoding="async" />
+    </div>
+    <figcaption>
+      <strong>Boston University</strong>
+      <span>B.S. Biomedical Engineering</span>
+    </figcaption>
+  </figure>
 </section>

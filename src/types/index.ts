@@ -32,6 +32,7 @@ export interface ExperienceProps {
 
 export interface ProjectProps {
   name: string;
+  category: string;
   summary: string;
   image: string;
   linkPreview?: string;
